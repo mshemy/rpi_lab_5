@@ -13,7 +13,6 @@ export default function Header({
   navItems = DEFAULT_NAV_ITEMS,
   activeSection = 'overview',
   onNavigate = () => {},
-  onBookClick = () => {},
 }) {
   return (
     <header className="site-header">
@@ -43,11 +42,7 @@ export default function Header({
         })}
       </nav>
 
-      <button
-        type="button"
-        className="site-header__cta"
-        onClick={onBookClick}
-      >
+      <button type="button" className="site-header__cta">
         Записаться
       </button>
     </header>
