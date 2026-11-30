@@ -1,8 +1,16 @@
+import Header from './components/Header/Header.jsx';
+import OverviewPage from './pages/OverviewPage/OverviewPage.jsx';
+import './App.css';
+
 export default function App() {
   return (
-    <div style={{ padding: '40px', textAlign: 'center' }}>
-      <h1>PULSE</h1>
-      <p>Базовая структура проекта инициализирована.</p>
+    <div className="app-shell">
+      <div className="app-container">
+        <Header />
+        <main className="app-main">
+          <OverviewPage />
+        </main>
+      </div>
     </div>
   );
 }

@@ -1,0 +1,17 @@
+.app-shell {
+  min-height: 100vh;
+  background-color: var(--color-bg-page);
+  padding: 28px 36px 32px;
+}
+
+.app-container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.app-main {
+  flex: 1;
+}
