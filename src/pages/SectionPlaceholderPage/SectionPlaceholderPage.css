@@ -1,0 +1,111 @@
+.section-page {
+  padding: 36px 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.section-page__hero {
+  background-color: var(--color-surface);
+  border-radius: 28px;
+  padding: 40px 44px;
+  box-shadow: var(--shadow-art-card);
+}
+
+.section-page__eyebrow {
+  margin: 0 0 16px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.section-page__title {
+  margin: 0 0 18px;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-text-heading);
+}
+
+.section-page__description {
+  margin: 0 0 28px;
+  max-width: 640px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
+
+.section-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.section-page__btn {
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 26px;
+  cursor: pointer;
+  transition: background-color var(--transition-base), transform var(--transition-base);
+}
+
+.section-page__btn--primary {
+  border: none;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-button);
+}
+
+.section-page__btn--primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.section-page__btn--secondary {
+  border: 1px solid #cde0df;
+  background-color: #f4faf9;
+  color: var(--color-text-heading);
+}
+
+.section-page__btn--secondary:hover {
+  background-color: #e6f3f2;
+}
+
+.section-page__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.section-page__card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-page__card-num {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.section-page__card-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-heading);
+}
+
+.section-page__card-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
