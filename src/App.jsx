@@ -26,7 +26,7 @@ export default function App() {
         return <ContactPage />;
       case 'overview':
       default:
-        return <OverviewPage onExploreClick={() => navigate('products')} />;
+        return <OverviewPage />;
     }
   };
 

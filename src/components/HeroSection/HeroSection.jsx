@@ -1,7 +1,7 @@
 import GeometricArt from '../GeometricArt/GeometricArt.jsx';
 import './HeroSection.css';
 
-export default function HeroSection({ onExploreClick = () => {} }) {
+export default function HeroSection() {
   return (
     <section className="hero-section">
       <div className="hero-section__content">
@@ -15,11 +15,7 @@ export default function HeroSection({ onExploreClick = () => {} }) {
           Исследуйте возможности, находите вдохновение и
           выбирайте то, что подходит именно вам.
         </p>
-        <button
-          type="button"
-          className="hero-section__cta"
-          onClick={onExploreClick}
-        >
+        <button type="button" className="hero-section__cta">
           Изучить
         </button>
       </div>
